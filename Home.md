@@ -1,2 +1,4 @@
 Welcome to the NSLmaze_UART_with_Raspy_FPGA_12Mbps wiki!
 <img width="1122" height="553" alt="image" src="https://github.com/user-attachments/assets/b24bb640-7a98-4827-b5f8-4c0fae29f2e1" />
+Used 60Mhz
+Uart 12Mhz(60Mhz/5)
