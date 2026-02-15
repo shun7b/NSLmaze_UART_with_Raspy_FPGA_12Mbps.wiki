@@ -7,3 +7,4 @@ DE0CV rxd is PIN B12<br>
 <img width="1003" height="643" alt="image" src="https://github.com/user-attachments/assets/f98e0276-db02-48c3-8415-0266d034869f" />
 <img width="989" height="635" alt="image" src="https://github.com/user-attachments/assets/63d85438-f273-41ed-a6d6-532d2e0df94d" />
 Rx_Data_o is reading 8bit data.
+<img width="652" height="157" alt="image" src="https://github.com/user-attachments/assets/84bf6495-db12-4f19-8a1f-c2c08afc6095" />
