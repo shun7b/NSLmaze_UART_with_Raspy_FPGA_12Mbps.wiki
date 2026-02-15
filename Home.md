@@ -4,3 +4,4 @@ Used 60Mhz
 Uart 12Mhz(60Mhz/5)<br>
 DE0CV rxd is PIN B12<br> 
  txd is PIN A12 with GPIO.
+<img width="1003" height="643" alt="image" src="https://github.com/user-attachments/assets/f98e0276-db02-48c3-8415-0266d034869f" />
