@@ -16,4 +16,4 @@ The input data is 18 words.
 6*6/2=18<br>
 0is goal<br> 1 (0b01)is road<br> 2(0b10)is start<br> 3(0b11) is wall<br>
 speed this system times is 24us<br>
-CPU time is 4us. (AMD Ryzen 9 9950X3D 16-Core Processor)
+CPU time is 4us with dijkstra method. (AMD Ryzen 9 9950X3D 16-Core Processor)
